@@ -23,7 +23,7 @@ Repurposes the unused TestHeraldItem to summon a Lacerax-looking familiar. The o
 
 
 
-**Installation**
+**INSTALLATION**
 Download and extract the desired mod into your Rogue Trader Modifications folder.
 Navigate to:
 %userprofile%\AppData\LocalLow\Owlcat Games\Warhammer 40000 Rogue Trader\
