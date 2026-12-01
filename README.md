@@ -19,3 +19,18 @@ Hotshot Hellguns use the Lasgun (Rifle) aiming animation. Also replaces the Supe
 
 **LaceraxFamiliar**
 Repurposes the unused TestHeraldItem to summon a Lacerax-looking familiar. The original Cherub item remains untouched.
+
+
+
+
+**Installation**
+Download and extract the desired mod into your Rogue Trader Modifications folder.
+Navigate to:
+%userprofile%\AppData\LocalLow\Owlcat Games\Warhammer 40000 Rogue Trader\
+
+Open OwlcatModificationManagerSettings.json.
+Add the mod's internal name to both EnabledModifications and ActiveModifications.
+Save the file and launch the game.
+To disable a mod, remove it from ActiveModifications and add it to DisabledModifications.
+
+**Note:** Do not overwrite existing entries in the configuration file.
