@@ -28,7 +28,7 @@ Download and extract the desired mod into your Rogue Trader Modifications folder
 Navigate to:
 %userprofile%\AppData\LocalLow\Owlcat Games\Warhammer 40000 Rogue Trader\
 
-Open OwlcatModificationManagerSettings.json.
+**Open OwlcatModificationManagerSettings.json.**
 Add the mod's internal name to both EnabledModifications and ActiveModifications.
 Save the file and launch the game.
 To disable a mod, remove it from ActiveModifications and add it to DisabledModifications.
